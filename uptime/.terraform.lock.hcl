@@ -26,19 +26,19 @@ provider "registry.terraform.io/kristofferahl/healthchecksio" {
 }
 
 provider "registry.terraform.io/uptimerobot/uptimerobot" {
-  version     = "1.13.0"
-  constraints = "1.13.0"
+  version     = "1.13.1"
+  constraints = "1.13.1"
   hashes = [
-    "h1:FAS41t8RX2qGB8HZpcpFhJlXLuxHcaHAjXAY/pU77IQ=",
-    "h1:hnSR9XVlGIBxx2b5f2Caaq5hQsSdx7fM8dP6BUs98OY=",
-    "zh:2fbb93c9c649b8337a6341c2c5632978759950119d8934b508aa84dd8a13007d",
-    "zh:43863d54b3d088b7f625578c26edb3ca16042d5ad6cfcc30395cbddf6a967660",
+    "h1:Xy8zhU/mpJ2AiE4/ZCbe83ZFFSUy4J7jMWXyRn9+nLQ=",
+    "h1:zWHvDCE+wSgZU+egLL9ipGljMRkYuWIG1VyTagL86kk=",
+    "zh:2b35680d78d6b44c3253b48b65cb0e90c038875fb2aeef4839d5fcc0cb00a000",
+    "zh:3432d4b8b8a0891fbf823628a24a9d87371390d1cef407eab7a8feab07edc945",
+    "zh:380a2f4b68f6e7f8c340909905334d00c6d2804fbeb9fd0955bd4021c0148cc4",
+    "zh:6828d11d8fc4e8ade865e31690f726046601e2c7a8c209adcc526b5df116cff0",
     "zh:890df766e9b839623b1f0437355032a3c006226a6c200cd911e15ee1a9014e9f",
-    "zh:8da67444c5e0bef6fbdbbcdd1226cb7273921e4cfbc8bbf7685ae536a81bf467",
-    "zh:ae6f0061f98175421c114fdf6c32f2368ba20d0c001231c121ae0a8e8e46edf0",
-    "zh:c5d0ce564e8422760d84d2403685e9b299cca779d80c25f3d45481559c037eb1",
-    "zh:deb9b6b57e0263765f6cfd2d5c1ec531901065512ae18c63a342fbce09b483dc",
-    "zh:e75df05778cded601c60777bd939dc2040a3e63f8a86b51154fe2e2af3d5917b",
-    "zh:f229c284cdf0637948ca804b08ffcbb3651ab82ff7a44aef245f8c1c797c02a0",
+    "zh:8bb0b3ab7330198679ebb27256d26e24a4132f5000d4c9a9423114b88080f12e",
+    "zh:a975e05ba0086b53fde76969a30fc4f6a579b938692d15448750cad627845953",
+    "zh:ef2f7a254686f9149dfdf0b3cf598116af2ce4507891e8516347660a27dc969e",
+    "zh:f39a20fe74c8ae6bbba7d49dee647ddd8e5d04b00020e04adeecafd1798e9c14",
   ]
 }
