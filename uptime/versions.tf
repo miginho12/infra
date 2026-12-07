@@ -7,7 +7,7 @@ terraform {
     # 공식 provider(API v3, Main API key). 2.0.0 은 잘못 배포됐다 삭제된 버전이라 1.x 안에서만 쓴다.
     uptimerobot = {
       source  = "uptimerobot/uptimerobot"
-      version = "= 1.13.0"
+      version = "1.13.3"
     }
     healthchecksio = {
       source  = "kristofferahl/healthchecksio"
